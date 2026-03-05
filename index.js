@@ -78,7 +78,7 @@ const displayLevelWord = (words) => {
   if (words.length == 0) {
     wordContainer.innerHTML = `
     <div class="text-center col-span-full py-10 space-y-3">
-        <img class="mx-auto" src="/assets/alert-error.png" alt="">
+        <img class="mx-auto" src="assets/alert-error.png" alt="">
         <p class="font-serif text-xl font-bangla">এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।</p>
         <h3 class="font-bold text-5xl font-bangla">নেক্সট Lesson এ যান</h3>
       </div>
